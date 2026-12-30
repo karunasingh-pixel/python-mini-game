@@ -6,7 +6,7 @@ Features
 - Interactive guessing with hints
 - Winner and loser detection
 - User-friendly console interface
-- Replay functionality<br>
+- Replay functionality
 Technologies Used<br>
 - Python
 - Random Module
