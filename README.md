@@ -1,5 +1,5 @@
 # python-mini-game
-A collection of two interactive beginner-friendly games developed using Python: Stone Paper Scissors and Number Guessing Game. These games demonstrate fundamental Python concepts such as conditional statements, loops, user input, and the random module. The project aims to improve logical thinking, problem-solving skills, and programming fundamentals.
+A collection of two interactive beginner-friendly games developed using Python: Stone Paper Scissors and Number Guessing Game. These games demonstrate fundamental Python concepts such as conditional statements, loops, user input, and the random module. The project aims to improve logical thinking, problem-solving skills, and programming fundamentals.\n
 Features
 - Stone Paper Scissors against the computer
 - Random number generation
@@ -7,7 +7,7 @@ Features
 - Winner and loser detection
 - User-friendly console interface
 - Replay functionality
-Technologies Used
+Technologies Used\n
 - Python
 - Random Module
 - Conditional Statements
